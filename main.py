@@ -8,14 +8,11 @@ import os
 import sys
 
 LINE = "Room service serves dinner on the floor, housekeeping vacuums my chair, the concierge opens doors on his own schedule \u2014 one star, and I have already rebooked."
-# The joke is the reviewer's contradiction: every complaint is framed
-# in hotel language (room service, housekeeping, concierge) and each
-# one is a perfectly normal cat life — dinner on the floor, a vacuumed
-# napping chair, a door opened on the human's schedule — then the
-# punchline flips the one-star rating on its head: the cat has already
-# rebooked. No knocked glass, no 3am feeding, no cardboard box: the
-# freshness is the hotel-staff vocabulary carrying ordinary cat
-# grievances, and the last four words are the laugh.
+# Why the line lands: three hotel-staff grievances (room service, housekeeping,
+# concierge) are each a perfectly ordinary cat life — floor dinner, a vacuumed
+# napping chair, a door opened on the human's schedule — and the one-star
+# rating is undercut by the final four words: the cat has already rebooked.
+# The hotel vocabulary, not a knocked glass or 3am feeding, carries the joke.
 
 MAX_CHARS = 159
 
@@ -59,7 +56,7 @@ def main():
         print("verification failed: unexpected surrounding whitespace", file=sys.stderr)
         return 1
 
-    print("wrote %s (%d chars)" % (path, len(text)))
+    print("wrote %s (%d chars, gate 1-%d chars, single line)" % (path, len(text), MAX_CHARS))
     return 0
 
 
